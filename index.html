@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Use your Android tablet as a second display for your Apple Silicon Mac over USB or paired Wi-Fi.">
+  <meta name="theme-color" content="#eff4f4">
+  <title>Android Monitor — A second display for your Mac</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="shell masthead">
+    <a class="brand" href="./" aria-label="Android Monitor home">
+      <img src="assets/icon.png" alt="" width="42" height="42">
+      <span>Android Monitor</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#setup">Setup</a>
+      <a href="https://github.com/Constantine-24/android-monitor-downloads/releases">Releases</a>
+    </nav>
+  </header>
+
+  <main class="shell" id="content">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <h1 id="headline">A second display for your Mac.</h1>
+        <p>Extend your desktop onto an Android tablet. Plug in over USB or connect over Wi-Fi after pairing.</p>
+        <a class="download" href="https://github.com/Constantine-24/android-monitor-downloads/releases/download/v0.6.0/AndroidMonitor-0.6.0-macOS-arm64.dmg">Download for macOS</a>
+        <div class="download-info">
+          <span>0.6.0 preview</span>
+          <a href="https://github.com/Constantine-24/android-monitor-downloads/releases/tag/v0.6.0">Release notes and checksum</a>
+        </div>
+      </div>
+      <figure class="hero-image">
+        <img src="assets/extended-display.jpg" alt="Illustration of a laptop and landscape tablet extending the same teal and coral desktop" width="1500" height="1000" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="setup" id="setup" aria-labelledby="setup-title">
+      <header class="setup-heading">
+        <h2 id="setup-title">Connect your tablet</h2>
+        <p>Apple Silicon with macOS 14 or later, an Android 11 or later tablet, and a USB data cable. The DMG includes the receiver and ADB.</p>
+      </header>
+      <ol class="steps" role="list">
+        <li>
+          <h3>Install on your Mac</h3>
+          <p>Open the DMG, drag Android Monitor into Applications, and launch it. Grant Screen Recording when prompted.</p>
+        </li>
+        <li>
+          <h3>Connect over USB</h3>
+          <p>Enable USB debugging in Android’s Developer options. Unlock the tablet, connect it, and approve the Mac when prompted.</p>
+        </li>
+        <li>
+          <h3>Install the receiver</h3>
+          <p>Keep the DMG mounted and run this in Terminal. If authorization interrupts setup, approve it and run the command again.</p>
+          <pre><code>"/Volumes/Android Monitor/Setup/setup-tablet.sh"</code></pre>
+        </li>
+      </ol>
+      <aside class="wifi">
+        <h3>Prefer Wi-Fi?</h3>
+        <p>Choose <strong>Pair Wi-Fi Using USB</strong> in the Mac app while the cable is connected. Then unplug and open Android Monitor on both devices on the same network.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <p>Developer ID signed. Notarized by Apple.</p>
+    <a href="https://github.com/Constantine-24/android-monitor-downloads/releases">All releases</a>
+  </footer>
+</body>
+</html>
